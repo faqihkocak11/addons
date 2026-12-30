@@ -1,3 +1,4 @@
+import { useState, useEffect } from 'react'
 import { Link } from 'react-router-dom'
 import { ArrowRight, Blocks, Code2, ShieldCheck, Sparkles } from 'lucide-react'
 import type { Addon } from '../types'
