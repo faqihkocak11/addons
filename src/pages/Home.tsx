@@ -1,6 +1,5 @@
 import { Link } from 'react-router-dom'
-import { ArrowRight, Blocks, Code2, Download, ShieldCheck, Sparkles } from 'lucide-react'
-import { useEffect,useState } from 'react'
+import { ArrowRight, Blocks, Code2, ShieldCheck, Sparkles } from 'lucide-react'
 import type { Addon } from '../types'
 import { getPublishedAddons } from '../lib/addons'
 import AddonGrid from '../components/AddonGrid'
